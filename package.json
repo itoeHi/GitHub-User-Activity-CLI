@@ -1,0 +1,22 @@
+{
+  "name": "cli_githubuseractivity",
+  "version": "1.0.0",
+  "description": "A CLI tool to fetch and display GitHub user activities",
+  "main": "github-activity.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bin": {
+    "github-activity": "./github-activity.js"
+  },
+  "keywords": [
+    "github",
+    "activity",
+    "cli",
+    "tracker"],
+  "author": "yilinDai",
+  "license": "ISC",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
